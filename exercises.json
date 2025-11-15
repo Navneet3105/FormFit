@@ -1,0 +1,47 @@
+{
+    "custom_exercises": {
+        "rightelb": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    61.56,
+                    157.09
+                ],
+                "RIGHT_ELBOW": [
+                    129.69,
+                    161.02
+                ],
+                "LEFT_SHOULDER": [
+                    81.83,
+                    86.19
+                ],
+                "RIGHT_SHOULDER": [
+                    17.04,
+                    22.13
+                ],
+                "LEFT_KNEE": [
+                    145.73,
+                    178.89
+                ],
+                "RIGHT_KNEE": [
+                    169.23,
+                    179.96
+                ],
+                "LEFT_HIP": [
+                    142.89,
+                    171.58
+                ],
+                "RIGHT_HIP": [
+                    174.31,
+                    179.91
+                ]
+            },
+            "created": "2025-11-15T05:59:40.762324",
+            "default_sets": 1,
+            "optimal_range": {
+                "joint": "LEFT_ELBOW",
+                "min": 90.0,
+                "max": 170.0
+            }
+        }
+    }
+}

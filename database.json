@@ -1,0 +1,1309 @@
+{
+    "therapists": {
+        "therapist1": {
+            "password": "therapist"
+        },
+        "therapist2": {
+            "password": "therapist"
+        }
+    },
+    "patients": {
+        "patient1": {
+            "password": "patient",
+            "assigned": {
+                "squat": 10,
+                "pushup": 10,
+                "curl": 10,
+                "raise": 10
+            },
+            "completed": {
+                "squat": 0,
+                "pushup": 20,
+                "curl": 110,
+                "raise": 120,
+                "kumalala": 13,
+                "shabalaba": 5,
+                "kambu": 10,
+                "flex": 20,
+                "balle balle": 20,
+                "rightelb": 30,
+                "aaa": 0
+            },
+            "custom_optimal": {
+                "squat": [
+                    30,
+                    170
+                ],
+                "pushup": [
+                    80,
+                    160
+                ],
+                "curl": [
+                    20,
+                    170
+                ],
+                "raise": [
+                    15,
+                    95
+                ]
+            },
+            "angle_stats": {
+                "raise": [
+                    {
+                        "timestamp": "2025-11-14T21:11:30.504192",
+                        "reps": 20,
+                        "rep_averages": [
+                            23.56,
+                            53.39,
+                            50.08,
+                            51.35,
+                            47.5,
+                            40.79,
+                            40.33,
+                            50.82,
+                            43.1,
+                            52.49,
+                            43.36,
+                            46.08,
+                            46.79,
+                            45.35,
+                            40.98,
+                            41.38,
+                            47.81,
+                            43.3,
+                            43.8,
+                            47.53,
+                            82.19
+                        ],
+                        "overall_avg": 42.36,
+                        "opt_range": [
+                            60,
+                            120
+                        ],
+                        "deviation_percent": 29.4
+                    },
+                    {
+                        "timestamp": "2025-11-14T23:36:44.346336",
+                        "reps": 10,
+                        "rep_averages": [
+                            30.69,
+                            17.75,
+                            51.52,
+                            51.61,
+                            28.7,
+                            54.45,
+                            55.39,
+                            51.94,
+                            54.67,
+                            54.13,
+                            77.59
+                        ],
+                        "overall_avg": 37.73,
+                        "angle_min": 0.71,
+                        "angle_max": 94.28,
+                        "range_avg_low": 15.28,
+                        "range_avg_high": 73.34,
+                        "rep_min": 17.75,
+                        "rep_max": 77.59,
+                        "rep_range": 59.84,
+                        "opt_range": [
+                            60,
+                            120
+                        ],
+                        "deviation_percent": 42.81
+                    },
+                    {
+                        "timestamp": "2025-11-15T04:28:19.848251",
+                        "reps": 10,
+                        "rep_averages": [
+                            30.36,
+                            45.46,
+                            77.44,
+                            53.97,
+                            33.0,
+                            92.67,
+                            68.78,
+                            94.12,
+                            89.46,
+                            81.78,
+                            91.44
+                        ],
+                        "overall_avg": 61.79,
+                        "angle_min": 1.01,
+                        "angle_max": 179.56,
+                        "range_avg_low": 13.91,
+                        "range_avg_high": 133.16,
+                        "rep_min": 30.36,
+                        "rep_max": 94.12,
+                        "rep_range": 63.76,
+                        "opt_range": [
+                            60,
+                            120
+                        ],
+                        "deviation_percent": 92.58,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    },
+                    {
+                        "timestamp": "2025-11-15T04:30:40.777824",
+                        "reps": 10,
+                        "rep_averages": [
+                            26.02,
+                            55.52,
+                            95.8,
+                            83.48,
+                            80.31,
+                            77.0,
+                            83.46,
+                            86.69,
+                            78.79,
+                            76.44,
+                            99.85
+                        ],
+                        "overall_avg": 73.39,
+                        "angle_min": 8.98,
+                        "angle_max": 173.08,
+                        "range_avg_low": 17.41,
+                        "range_avg_high": 140.8,
+                        "rep_min": 26.02,
+                        "rep_max": 99.85,
+                        "rep_range": 73.83,
+                        "opt_range": [
+                            15,
+                            95
+                        ],
+                        "deviation_percent": 12.35,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    },
+                    {
+                        "timestamp": "2025-11-15T06:12:46.007247",
+                        "reps": 10,
+                        "rep_averages": [
+                            32.47,
+                            55.72,
+                            56.69,
+                            86.75,
+                            68.6,
+                            94.26,
+                            106.3,
+                            71.28,
+                            70.02,
+                            69.51,
+                            83.04
+                        ],
+                        "overall_avg": 63.1,
+                        "angle_min": 0.54,
+                        "angle_max": 179.43,
+                        "range_avg_low": 16.18,
+                        "range_avg_high": 130.93,
+                        "rep_min": 32.47,
+                        "rep_max": 106.3,
+                        "rep_range": 73.83,
+                        "opt_range": [
+                            15,
+                            95
+                        ],
+                        "deviation_percent": 30.34,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    }
+                ],
+                "curl": [
+                    {
+                        "timestamp": "2025-11-14T22:58:11.486558",
+                        "reps": 20,
+                        "rep_averages": [
+                            165.33,
+                            99.13,
+                            103.4,
+                            96.1,
+                            92.05,
+                            85.09,
+                            92.0,
+                            94.28,
+                            95.09,
+                            105.66,
+                            89.84,
+                            93.1,
+                            88.71,
+                            91.31,
+                            88.95,
+                            89.91,
+                            94.66,
+                            97.66,
+                            96.77,
+                            93.16,
+                            39.78
+                        ],
+                        "overall_avg": 102.07,
+                        "angle_min": 2.99,
+                        "angle_max": 179.99,
+                        "range_avg_low": 26.59,
+                        "range_avg_high": 171.12,
+                        "rep_min": 39.78,
+                        "rep_max": 165.33,
+                        "rep_range": 125.55,
+                        "opt_range": [
+                            20,
+                            170
+                        ],
+                        "deviation_percent": 83.7
+                    },
+                    {
+                        "timestamp": "2025-11-14T23:01:14.972372",
+                        "reps": 20,
+                        "rep_averages": [
+                            162.91,
+                            104.69,
+                            100.49,
+                            99.84,
+                            99.37,
+                            95.62,
+                            92.5,
+                            96.77,
+                            92.71,
+                            95.76,
+                            88.33,
+                            87.61,
+                            93.89,
+                            92.14,
+                            89.68,
+                            88.64,
+                            99.36,
+                            87.57,
+                            103.71,
+                            97.65,
+                            33.03
+                        ],
+                        "overall_avg": 99.93,
+                        "angle_min": 14.77,
+                        "angle_max": 179.99,
+                        "range_avg_low": 22.78,
+                        "range_avg_high": 172.7,
+                        "rep_min": 33.03,
+                        "rep_max": 162.91,
+                        "rep_range": 129.88,
+                        "opt_range": [
+                            20,
+                            170
+                        ],
+                        "deviation_percent": 6.46
+                    },
+                    {
+                        "timestamp": "2025-11-15T07:46:23.574681",
+                        "reps": 6,
+                        "rep_averages": [
+                            150.6,
+                            119.44,
+                            142.74,
+                            99.08,
+                            94.91,
+                            64.54,
+                            126.32
+                        ],
+                        "overall_avg": 113.16,
+                        "angle_min": 2.31,
+                        "angle_max": 179.27,
+                        "range_avg_low": 48.58,
+                        "range_avg_high": 165.26,
+                        "rep_min": 64.54,
+                        "rep_max": 150.6,
+                        "rep_range": 86.06,
+                        "opt_range": [
+                            20,
+                            170
+                        ],
+                        "deviation_percent": 25.03,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    },
+                    {
+                        "timestamp": "2025-11-15T07:47:16.402874",
+                        "reps": 10,
+                        "rep_averages": [
+                            137.35,
+                            91.56,
+                            99.31,
+                            95.25,
+                            97.69,
+                            83.82,
+                            88.4,
+                            124.8,
+                            119.72,
+                            104.11,
+                            53.83
+                        ],
+                        "overall_avg": 107.45,
+                        "angle_min": 11.76,
+                        "angle_max": 179.34,
+                        "range_avg_low": 44.56,
+                        "range_avg_high": 157.48,
+                        "rep_min": 53.83,
+                        "rep_max": 137.35,
+                        "rep_range": 83.52,
+                        "opt_range": [
+                            20,
+                            170
+                        ],
+                        "deviation_percent": 14.62,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    },
+                    {
+                        "timestamp": "2025-11-15T07:47:45.543340",
+                        "reps": 4,
+                        "rep_averages": [
+                            103.27,
+                            68.79,
+                            141.49,
+                            135.98,
+                            140.28
+                        ],
+                        "overall_avg": 121.27,
+                        "angle_min": 20.17,
+                        "angle_max": 179.85,
+                        "range_avg_low": 70.77,
+                        "range_avg_high": 163.1,
+                        "rep_min": 68.79,
+                        "rep_max": 141.49,
+                        "rep_range": 72.7,
+                        "opt_range": [
+                            20,
+                            170
+                        ],
+                        "deviation_percent": 24.67,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": null,
+                        "sets_completed_snapshot": 0
+                    }
+                ],
+                "kumalala": [
+                    {
+                        "timestamp": "2025-11-15T03:38:45.455191",
+                        "reps": 3,
+                        "rep_averages": [
+                            106.26,
+                            57.87,
+                            90.54,
+                            5.72
+                        ],
+                        "overall_avg": 82.92,
+                        "angle_min": 3.17,
+                        "angle_max": 179.86,
+                        "range_avg_low": 18.2,
+                        "range_avg_high": 167.44,
+                        "rep_min": 5.72,
+                        "rep_max": 106.26,
+                        "rep_range": 100.54,
+                        "opt_range": [
+                            null,
+                            null
+                        ],
+                        "deviation_percent": 27.58
+                    },
+                    {
+                        "timestamp": "2025-11-15T03:41:05.222746",
+                        "reps": 10,
+                        "rep_averages": [
+                            33.55,
+                            66.55,
+                            47.77,
+                            51.75,
+                            58.02,
+                            80.71,
+                            81.87,
+                            78.86,
+                            78.91,
+                            80.31,
+                            5.44
+                        ],
+                        "overall_avg": 51.67,
+                        "angle_min": 0.12,
+                        "angle_max": 179.96,
+                        "range_avg_low": 11.06,
+                        "range_avg_high": 123.51,
+                        "rep_min": 5.44,
+                        "rep_max": 81.87,
+                        "rep_range": 76.43,
+                        "opt_range": [
+                            null,
+                            null
+                        ],
+                        "deviation_percent": 16.59
+                    }
+                ],
+                "shabalaba": [
+                    {
+                        "timestamp": "2025-11-15T04:01:18.908849",
+                        "reps": 5,
+                        "rep_averages": [
+                            90.58,
+                            102.22,
+                            118.13,
+                            97.11,
+                            100.58,
+                            63.37
+                        ],
+                        "overall_avg": 106.26,
+                        "angle_min": 4.3,
+                        "angle_max": 179.97,
+                        "range_avg_low": 50.13,
+                        "range_avg_high": 168.6,
+                        "rep_min": 63.37,
+                        "rep_max": 118.13,
+                        "rep_range": 54.76,
+                        "opt_range": [
+                            null,
+                            null
+                        ],
+                        "deviation_percent": 5.33,
+                        "assigned_reps": null,
+                        "assigned_sets": null,
+                        "sets_completed": 1
+                    }
+                ],
+                "kambu": [
+                    {
+                        "timestamp": "2025-11-15T04:23:23.834134",
+                        "reps": 10,
+                        "rep_averages": [
+                            142.86,
+                            153.3,
+                            149.54,
+                            112.57,
+                            118.21,
+                            144.67,
+                            146.29,
+                            155.16,
+                            132.96,
+                            136.57,
+                            27.75
+                        ],
+                        "overall_avg": 141.12,
+                        "angle_min": 1.08,
+                        "angle_max": 179.99,
+                        "range_avg_low": 80.07,
+                        "range_avg_high": 175.77,
+                        "rep_min": 27.75,
+                        "rep_max": 155.16,
+                        "rep_range": 127.41,
+                        "opt_range": [
+                            90.0,
+                            180.0
+                        ],
+                        "deviation_percent": 41.56,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 5,
+                        "sets_completed_snapshot": 1
+                    }
+                ],
+                "flex": [
+                    {
+                        "timestamp": "2025-11-15T04:26:35.924028",
+                        "reps": 10,
+                        "rep_averages": [
+                            144.14,
+                            120.39,
+                            109.34,
+                            103.32,
+                            111.02,
+                            115.49,
+                            93.29,
+                            109.71,
+                            109.36,
+                            109.52,
+                            45.14
+                        ],
+                        "overall_avg": 115.43,
+                        "angle_min": 33.75,
+                        "angle_max": 179.12,
+                        "range_avg_low": 50.4,
+                        "range_avg_high": 167.06,
+                        "rep_min": 45.14,
+                        "rep_max": 144.14,
+                        "rep_range": 99.0,
+                        "opt_range": [
+                            30.0,
+                            160.0
+                        ],
+                        "deviation_percent": 5.32,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 10,
+                        "sets_completed_snapshot": 1
+                    },
+                    {
+                        "timestamp": "2025-11-15T04:27:34.093093",
+                        "reps": 10,
+                        "rep_averages": [
+                            139.7,
+                            98.13,
+                            100.46,
+                            91.63,
+                            109.0,
+                            81.89,
+                            98.04,
+                            93.87,
+                            100.53,
+                            105.78,
+                            41.09
+                        ],
+                        "overall_avg": 100.71,
+                        "angle_min": 28.01,
+                        "angle_max": 179.96,
+                        "range_avg_low": 49.58,
+                        "range_avg_high": 157.9,
+                        "rep_min": 41.09,
+                        "rep_max": 139.7,
+                        "rep_range": 98.61,
+                        "opt_range": [
+                            30.0,
+                            160.0
+                        ],
+                        "deviation_percent": 8.0,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 10,
+                        "sets_completed_snapshot": 2
+                    }
+                ],
+                "balle balle": [
+                    {
+                        "timestamp": "2025-11-15T05:56:58.276532",
+                        "reps": 10,
+                        "rep_averages": [
+                            122.92,
+                            85.28,
+                            114.49,
+                            117.55,
+                            143.33,
+                            109.3,
+                            115.42,
+                            99.82,
+                            110.61,
+                            91.7,
+                            15.58
+                        ],
+                        "overall_avg": 113.84,
+                        "angle_min": 0.09,
+                        "angle_max": 180.0,
+                        "range_avg_low": 43.08,
+                        "range_avg_high": 167.66,
+                        "rep_min": 15.58,
+                        "rep_max": 143.33,
+                        "rep_range": 127.75,
+                        "opt_range": [
+                            50.0,
+                            150.0
+                        ],
+                        "deviation_percent": 27.75,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 1,
+                        "sets_completed_snapshot": 1
+                    },
+                    {
+                        "timestamp": "2025-11-15T05:57:32.406696",
+                        "reps": 10,
+                        "rep_averages": [
+                            166.26,
+                            74.45,
+                            85.52,
+                            109.76,
+                            115.32,
+                            64.41,
+                            130.22,
+                            77.57,
+                            87.28,
+                            96.87,
+                            16.77
+                        ],
+                        "overall_avg": 104.87,
+                        "angle_min": 0.07,
+                        "angle_max": 179.99,
+                        "range_avg_low": 10.62,
+                        "range_avg_high": 173.39,
+                        "rep_min": 16.77,
+                        "rep_max": 166.26,
+                        "rep_range": 149.49,
+                        "opt_range": [
+                            50.0,
+                            150.0
+                        ],
+                        "deviation_percent": 49.49,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 1,
+                        "sets_completed_snapshot": 2
+                    }
+                ],
+                "rightelb": [
+                    {
+                        "timestamp": "2025-11-15T06:00:18.351224",
+                        "reps": 10,
+                        "rep_averages": [
+                            144.31,
+                            104.84,
+                            101.91,
+                            113.12,
+                            106.84,
+                            111.18,
+                            118.9,
+                            106.38,
+                            106.03,
+                            113.33,
+                            66.09
+                        ],
+                        "overall_avg": 113.49,
+                        "angle_min": 40.74,
+                        "angle_max": 172.76,
+                        "range_avg_low": 58.66,
+                        "range_avg_high": 161.75,
+                        "rep_min": 66.09,
+                        "rep_max": 144.31,
+                        "rep_range": 78.22,
+                        "opt_range": [
+                            90.0,
+                            170.0
+                        ],
+                        "deviation_percent": 10.62,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 1,
+                        "sets_completed_snapshot": 1
+                    },
+                    {
+                        "timestamp": "2025-11-15T06:11:39.641939",
+                        "reps": 10,
+                        "rep_averages": [
+                            155.12,
+                            102.11,
+                            96.65,
+                            102.96,
+                            103.7,
+                            103.0,
+                            99.7,
+                            101.8,
+                            115.14,
+                            106.68,
+                            64.34
+                        ],
+                        "overall_avg": 110.06,
+                        "angle_min": 27.24,
+                        "angle_max": 179.73,
+                        "range_avg_low": 46.01,
+                        "range_avg_high": 167.01,
+                        "rep_min": 64.34,
+                        "rep_max": 155.12,
+                        "rep_range": 90.78,
+                        "opt_range": [
+                            90.0,
+                            170.0
+                        ],
+                        "deviation_percent": 13.47,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 1,
+                        "sets_completed_snapshot": 2
+                    },
+                    {
+                        "timestamp": "2025-11-15T08:50:29.957952",
+                        "reps": 10,
+                        "rep_averages": [
+                            151.98,
+                            115.86,
+                            92.24,
+                            99.0,
+                            107.09,
+                            112.85,
+                            107.8,
+                            98.66,
+                            99.06,
+                            82.6,
+                            57.6
+                        ],
+                        "overall_avg": 111.28,
+                        "angle_min": 19.39,
+                        "angle_max": 179.05,
+                        "range_avg_low": 57.5,
+                        "range_avg_high": 158.02,
+                        "rep_min": 57.6,
+                        "rep_max": 151.98,
+                        "rep_range": 94.38,
+                        "opt_range": [
+                            90.0,
+                            170.0
+                        ],
+                        "deviation_percent": 21.98,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": 1,
+                        "exercise_default_sets_snapshot": 1,
+                        "sets_completed_snapshot": 3
+                    }
+                ],
+                "aaa": [
+                    {
+                        "timestamp": "2025-11-15T06:11:15.752804",
+                        "reps": 0,
+                        "rep_averages": [
+                            178.87
+                        ],
+                        "overall_avg": 178.87,
+                        "angle_min": 172.77,
+                        "angle_max": 180.0,
+                        "range_avg_low": 178.04,
+                        "range_avg_high": 179.58,
+                        "rep_min": 178.87,
+                        "rep_max": 178.87,
+                        "rep_range": 0.0,
+                        "opt_range": [
+                            90.0,
+                            160.0
+                        ],
+                        "deviation_percent": 26.95,
+                        "assigned_reps_snapshot": null,
+                        "assigned_sets_snapshot": null,
+                        "exercise_default_sets_snapshot": 10,
+                        "sets_completed_snapshot": 1
+                    }
+                ]
+            },
+            "messages": {
+                "from_therapist": [
+                    {
+                        "timestamp": "2025-11-14T23:03:42.091005",
+                        "text": "hi"
+                    },
+                    {
+                        "timestamp": "2025-11-15T05:39:58.783710",
+                        "text": "hi"
+                    },
+                    {
+                        "timestamp": "2025-11-15T06:01:53.553745",
+                        "text": "nice work!"
+                    },
+                    {
+                        "timestamp": "2025-11-15T06:13:09.446491",
+                        "text": "hi"
+                    }
+                ],
+                "from_patient": [
+                    {
+                        "timestamp": "2025-11-14T23:01:55.396921",
+                        "text": "hello"
+                    },
+                    {
+                        "timestamp": "2025-11-15T04:23:52.299465",
+                        "text": "heyy"
+                    },
+                    {
+                        "timestamp": "2025-11-15T05:40:38.507887",
+                        "text": "hello"
+                    },
+                    {
+                        "timestamp": "2025-11-15T06:02:09.957721",
+                        "text": "thank youu"
+                    }
+                ]
+            },
+            "assigned_sets": {
+                "rightelb": 1,
+                "test": 0
+            },
+            "sets_completed": {
+                "shabalaba": 1,
+                "kambu": 1,
+                "flex": 2,
+                "balle balle": 2,
+                "rightelb": 3,
+                "aaa": 1
+            }
+        },
+        "patient2": {
+            "password": "patient",
+            "assigned": {
+                "squat": 10,
+                "pushup": 10,
+                "curl": 10,
+                "raise": 10
+            },
+            "completed": {
+                "squat": 0,
+                "pushup": 0,
+                "curl": 0,
+                "raise": 10
+            },
+            "custom_optimal": {
+                "squat": null,
+                "pushup": null,
+                "curl": null,
+                "raise": null
+            },
+            "messages": {
+                "from_therapist": [],
+                "from_patient": []
+            }
+        }
+    },
+    "exercises": {
+        "kumalala": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    87.0,
+                    179.97
+                ],
+                "RIGHT_ELBOW": [
+                    114.22,
+                    179.87
+                ],
+                "LEFT_SHOULDER": [
+                    7.84,
+                    179.33
+                ],
+                "RIGHT_SHOULDER": [
+                    0.87,
+                    179.39
+                ],
+                "LEFT_KNEE": [
+                    22.74,
+                    179.93
+                ],
+                "RIGHT_KNEE": [
+                    80.61,
+                    179.97
+                ],
+                "LEFT_HIP": [
+                    21.59,
+                    179.93
+                ],
+                "RIGHT_HIP": [
+                    111.0,
+                    176.39
+                ]
+            },
+            "created": "2025-11-15T03:37:46.120687"
+        },
+        "shabalaba": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    145.19,
+                    179.44
+                ],
+                "RIGHT_ELBOW": [
+                    149.54,
+                    174.41
+                ],
+                "LEFT_SHOULDER": [
+                    60.51,
+                    173.8
+                ],
+                "RIGHT_SHOULDER": [
+                    74.04,
+                    174.01
+                ],
+                "LEFT_KNEE": [
+                    168.1,
+                    179.93
+                ],
+                "RIGHT_KNEE": [
+                    172.04,
+                    180.0
+                ],
+                "LEFT_HIP": [
+                    172.01,
+                    179.98
+                ],
+                "RIGHT_HIP": [
+                    169.32,
+                    178.48
+                ]
+            },
+            "created": "2025-11-15T03:57:21.729947"
+        },
+        "kambu": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    28.94,
+                    178.36
+                ],
+                "RIGHT_ELBOW": [
+                    44.75,
+                    179.63
+                ],
+                "LEFT_SHOULDER": [
+                    0.97,
+                    93.88
+                ],
+                "RIGHT_SHOULDER": [
+                    57.22,
+                    102.99
+                ],
+                "LEFT_KNEE": [
+                    169.14,
+                    180.0
+                ],
+                "RIGHT_KNEE": [
+                    164.18,
+                    179.98
+                ],
+                "LEFT_HIP": [
+                    165.52,
+                    179.93
+                ],
+                "RIGHT_HIP": [
+                    169.79,
+                    180.0
+                ]
+            },
+            "created": "2025-11-15T04:14:05.072704",
+            "default_sets": 5,
+            "optimal_range": {
+                "joint": "LEFT_ELBOW",
+                "min": 90.0,
+                "max": 180.0
+            }
+        },
+        "flex": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    153.34,
+                    163.64
+                ],
+                "RIGHT_ELBOW": [
+                    42.51,
+                    173.39
+                ],
+                "LEFT_SHOULDER": [
+                    27.26,
+                    34.21
+                ],
+                "RIGHT_SHOULDER": [
+                    73.44,
+                    86.12
+                ],
+                "LEFT_KNEE": [
+                    176.8,
+                    179.91
+                ],
+                "RIGHT_KNEE": [
+                    176.97,
+                    179.85
+                ],
+                "LEFT_HIP": [
+                    170.44,
+                    176.13
+                ],
+                "RIGHT_HIP": [
+                    173.57,
+                    177.74
+                ]
+            },
+            "created": "2025-11-15T04:25:46.363738",
+            "default_sets": 10,
+            "optimal_range": {
+                "joint": "RIGHT_ELBOW",
+                "min": 30.0,
+                "max": 160.0
+            }
+        },
+        "pats": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    68.0,
+                    177.54
+                ],
+                "RIGHT_ELBOW": [
+                    20.91,
+                    179.89
+                ],
+                "LEFT_SHOULDER": [
+                    3.79,
+                    100.61
+                ],
+                "RIGHT_SHOULDER": [
+                    10.22,
+                    120.43
+                ],
+                "LEFT_KNEE": [
+                    172.57,
+                    179.93
+                ],
+                "RIGHT_KNEE": [
+                    171.64,
+                    179.84
+                ],
+                "LEFT_HIP": [
+                    171.94,
+                    179.99
+                ],
+                "RIGHT_HIP": [
+                    165.8,
+                    175.36
+                ]
+            },
+            "created": "2025-11-15T05:33:19.464845",
+            "default_sets": 10,
+            "optimal_range": {
+                "joint": "RIGHT_ELBOW",
+                "min": 0.0,
+                "max": 90.0
+            }
+        },
+        "balle balle": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    13.57,
+                    178.59
+                ],
+                "RIGHT_ELBOW": [
+                    42.07,
+                    178.59
+                ],
+                "LEFT_SHOULDER": [
+                    8.99,
+                    125.19
+                ],
+                "RIGHT_SHOULDER": [
+                    23.24,
+                    126.08
+                ],
+                "LEFT_KNEE": [
+                    176.54,
+                    179.86
+                ],
+                "RIGHT_KNEE": [
+                    174.34,
+                    179.98
+                ],
+                "LEFT_HIP": [
+                    170.71,
+                    176.7
+                ],
+                "RIGHT_HIP": [
+                    173.95,
+                    179.99
+                ]
+            },
+            "created": "2025-11-15T05:54:19.733031",
+            "default_sets": 1,
+            "optimal_range": {
+                "joint": "LEFT_ELBOW",
+                "min": 50.0,
+                "max": 150.0
+            }
+        },
+        "rightelb": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    61.56,
+                    157.09
+                ],
+                "RIGHT_ELBOW": [
+                    129.69,
+                    161.02
+                ],
+                "LEFT_SHOULDER": [
+                    81.83,
+                    86.19
+                ],
+                "RIGHT_SHOULDER": [
+                    17.04,
+                    22.13
+                ],
+                "LEFT_KNEE": [
+                    145.73,
+                    178.89
+                ],
+                "RIGHT_KNEE": [
+                    169.23,
+                    179.96
+                ],
+                "LEFT_HIP": [
+                    142.89,
+                    171.58
+                ],
+                "RIGHT_HIP": [
+                    174.31,
+                    179.91
+                ]
+            },
+            "created": "2025-11-15T05:59:40.762324",
+            "default_sets": 1,
+            "optimal_range": {
+                "joint": "LEFT_ELBOW",
+                "min": 90.0,
+                "max": 170.0
+            }
+        },
+        "abc": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    0.64,
+                    180.0
+                ],
+                "RIGHT_ELBOW": [
+                    6.56,
+                    178.32
+                ],
+                "LEFT_SHOULDER": [
+                    0.33,
+                    50.83
+                ],
+                "RIGHT_SHOULDER": [
+                    0.4,
+                    58.62
+                ],
+                "LEFT_KNEE": [
+                    2.67,
+                    179.99
+                ],
+                "RIGHT_KNEE": [
+                    0.32,
+                    180.0
+                ],
+                "LEFT_HIP": [
+                    1.44,
+                    179.48
+                ],
+                "RIGHT_HIP": [
+                    27.51,
+                    179.92
+                ]
+            },
+            "created": "2025-11-15T06:09:56.397304",
+            "default_sets": 0
+        },
+        "aaa": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    59.5,
+                    155.69
+                ],
+                "RIGHT_ELBOW": [
+                    10.74,
+                    177.74
+                ],
+                "LEFT_SHOULDER": [
+                    65.63,
+                    79.67
+                ],
+                "RIGHT_SHOULDER": [
+                    0.17,
+                    79.66
+                ],
+                "LEFT_KNEE": [
+                    7.22,
+                    178.63
+                ],
+                "RIGHT_KNEE": [
+                    13.87,
+                    179.76
+                ],
+                "LEFT_HIP": [
+                    23.02,
+                    173.42
+                ],
+                "RIGHT_HIP": [
+                    10.52,
+                    179.88
+                ]
+            },
+            "created": "2025-11-15T06:10:44.787937",
+            "default_sets": 10,
+            "optimal_range": {
+                "joint": "LEFT_KNEE",
+                "min": 90.0,
+                "max": 160.0
+            }
+        },
+        "test": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    4.2,
+                    158.89
+                ],
+                "RIGHT_ELBOW": [
+                    82.53,
+                    154.81
+                ],
+                "LEFT_SHOULDER": [
+                    46.71,
+                    87.14
+                ],
+                "RIGHT_SHOULDER": [
+                    21.68,
+                    85.94
+                ],
+                "LEFT_KNEE": [
+                    0.69,
+                    174.35
+                ],
+                "RIGHT_KNEE": [
+                    1.49,
+                    178.6
+                ],
+                "LEFT_HIP": [
+                    10.27,
+                    169.29
+                ],
+                "RIGHT_HIP": [
+                    0.46,
+                    177.71
+                ]
+            },
+            "created": "2025-11-15T08:47:56.725981",
+            "default_sets": 0
+        },
+        "test1": {
+            "joints": {
+                "LEFT_ELBOW": [
+                    6.32,
+                    171.33
+                ],
+                "RIGHT_ELBOW": [
+                    36.86,
+                    166.07
+                ],
+                "LEFT_SHOULDER": [
+                    1.62,
+                    30.93
+                ],
+                "RIGHT_SHOULDER": [
+                    3.98,
+                    27.63
+                ],
+                "LEFT_KNEE": [
+                    118.54,
+                    179.98
+                ],
+                "RIGHT_KNEE": [
+                    59.58,
+                    179.96
+                ],
+                "LEFT_HIP": [
+                    99.42,
+                    179.95
+                ],
+                "RIGHT_HIP": [
+                    87.17,
+                    179.69
+                ]
+            },
+            "created": "2025-11-15T08:48:21.137985",
+            "default_sets": 0
+        }
+    }
+}
